@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إلى نوني ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Amiri:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background: linear-gradient(135deg,#fff0f5,#ffe1eb,#fff8fb);
+    color: #85445f;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.hearts {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.heart {
+    position: absolute;
+    bottom: -40px;
+    color: #ed91b2;
+    opacity: .5;
+    animation: float 9s linear infinite;
+}
+
+@keyframes float {
+    0% {transform: translateY(0) rotate(0); opacity: 0;}
+    20% {opacity: .6;}
+    100% {transform: translateY(-110vh) rotate(360deg); opacity: 0;}
+}
+
+.container {
+    position: relative;
+    z-index: 1;
+    width: 90%;
+    max-width: 650px;
+    margin: 55px auto;
+    padding: 35px 25px;
+    text-align: center;
+    background: rgba(255,255,255,.82);
+    border: 1px solid white;
+    border-radius: 30px;
+    box-shadow: 0 15px 55px #d77d9c2b;
+}
+
+.flower {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.small-title {
+    color: #c47c98;
+    font-size: 14px;
+    letter-spacing: 3px;
+}
+
+h1 {
+    font-family: 'Amiri', serif;
+    font-size: 75px;
+    color: #d46f98;
+    margin: 10px 0;
+    text-shadow: 2px 4px 15px #e9a4bd66;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #a45e79;
+}
+
+.line {
+    width: 90px;
+    height: 3px;
+    background: #e9a0b9;
+    margin: 25px auto;
+    border-radius: 10px;
+}
+
+.date {
+    display: inline-block;
+    background: #fff0f5;
+    padding: 12px 28px;
+    border-radius: 30px;
+    color: #bd6688;
+    font-weight: bold;
+    margin: 10px 0 25px;
+}
+
+.message {
+    font-family: 'Amiri', serif;
+    font-size: 23px;
+    line-height: 2.1;
+    color: #795064;
+    padding: 5px;
+}
+
+.message strong {
+    color: #d36f96;
+}
+
+button {
+    border: none;
+    background: linear-gradient(135deg,#ed9ab8,#d66e96);
+    color: white;
+    padding: 16px 35px;
+    border-radius: 40px;
+    font-family: 'Cairo',sans-serif;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 25px;
+    box-shadow: 0 8px 22px #d66e9644;
+    transition: .3s;
+}
+
+button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px #d66e9666;
+}
+
+#gift {
+    display: none;
+    margin-top: 30px;
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.gift-message {
+    background: #fff1f6;
+    border: 1px dashed #e9a0b9;
+    border-radius: 22px;
+    padding: 22px 15px;
+    font-family: 'Amiri',serif;
+    font-size: 24px;
+    line-height: 2;
+}
+
+.music {
+    margin-top: 22px;
+}
+
+iframe {
+    width: 100%;
+    height: 200px;
+    border: none;
+    border-radius: 18px;
+    margin-top: 15px;
+}
+
+.signature {
+    margin-top: 35px;
+    font-family: 'Amiri',serif;
+    font-size: 26px;
+    color: #cb7295;
+}
+
+.footer {
+    font-size: 12px;
+    color: #c58ba0;
+    margin-top: 20px;
+}
+
+@media(max-width:480px) {
+    .container {padding: 28px 17px;}
+    h1 {font-size: 62px;}
+    .message {font-size: 21px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<div class="container">
+
+    <div class="flower">🌷</div>
+
+    <div class="small-title">
+        A SPECIAL DAY FOR SOMEONE SPECIAL
+    </div>
+
+    <h1>نوني</h1>
+
+    <div class="subtitle">
+        اليوم مو يوم عادي.. اليوم ميلاد أجمل شخص ❤️
+    </div>
+
+    <div class="line"></div>
+
+    <div class="date">
+        🎂 1432 / 07 / 08
+    </div>
+
+    <div class="message">
+
+        كل عام وأنتِ بخير يا <strong>نوني</strong>،
+        وكل عام وأيامك مليانة فرح وسعادة وراحة بال.
+
+        <br>
+
+       اليوم يوم مميز لأنه اليوم اللي انولدت فيه إنسانة
+غالييييه علي وانسانه حبيتها من كللل قلبي .. 
+   
+
+        <br>
+
+        أتمنى لك سنة جديدة مليانة سعاده وفرح 
+        و ابام مدييده بصحه وعافيه , اتمنى وجودي معك بكلل سنه جديده بحياتك ...
+
+        <br>
+
+      
+        ياحبيبتي , اتمنى لك ايااام مليانه سعاده اتمنى لك ضحكه م تفارق وجهك الحلوو ..
+      
+
+        <br>
+
+           عيد ميلاد عيد يا أجمل صدفه
+
+  احبك ماما..❤️
+
+    </div>
+
+    <div class="line"></div>
+
+    <button onclick="showGift()" id="giftButton">
+        اضغطي هنا يا دنيت        اضغطي هنا يا دنيتي 🎁ي 🎁
+    </button>
+
+    <div id="gift">
+
+        <div class="gift-message">
+
+            🎀 مفاجأة صغيرة لك 🎀
+
+            <br>
+
+                  نوني، حبيت اعبر لك كلامي بأغنيه بسيطه 
+                          رنونتي..
+            انتي موطني الثاني انتي حناني وكل اماني
+                          احبك  
+           و أحب كل لحظه اكون فيها معك ي حبيبتي
+                  
+                 كللل عام وحبيبتي بخير 
+        
+            <br>
+
+            <strong> ..❤️</strong>
+
+            <div class="music">
+                <iframe
+                    id="song"
+                    allow="autoplay; encrypted-media; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+        </div>
+
+        <div class="signature">
+            من حبيبك خلودي ❤️
+        </div>
+
+    </div>
+
+    <div class="footer">
+        MADE WITH LOVE ♡
+    </div>
+
+</div>
+
+<script>
+
+// القلوب المتحركة
+const hearts = document.getElementById('hearts');
+
+for(let i=0; i<22; i++) {
+    const heart = document.createElement('div');
+    heart.className = 'heart';
+    heart.innerHTML = '♥';
+    heart.style.left = Math.random()*100 + '%';
+    heart.style.animationDuration = (6+Math.random()*8)+'s';
+    heart.style.animationDelay = Math.random()*8+'s';
+    heart.style.fontSize = (15+Math.random()*25)+'px';
+    hearts.appendChild(heart);
+}
+
+// إظهار المفاجأة والأغنية
+function showGift() {
+
+    document.getElementById('gift').style.display = 'block';
+
+    document.getElementById('song').src =
+    'https://www.youtube.com/embed/mg3ShWnu10A?autoplay=1&rel=0';
+
+    document.getElementById('giftButton').innerHTML =
+    'أحلى عيد ميلاد يا نوني ❤️';
+
+    document.getElementById('gift').scrollIntoView({
+        behavior: 'smooth',
+        block: 'center'
+    });
+
+    document.getElementById('giftButton').disabled = true;
+}
+
+</script>
+
+</body>
+</html>
